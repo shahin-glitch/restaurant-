@@ -6,8 +6,8 @@ A React app (Vite) showcasing a restaurant menu with reusable components and lis
 - `MenuItem` (src/components/MenuItem.jsx): Reusable component that displays a dish and a vegetarian badge when applicable.
 
 ## Links
-- **GitHub Repository:** (add your GitHub link here)
-- **Live Website:** (add your Vercel/Netlify link here)
+- **GitHub Repository:** https://github.com/shahin-glitch/restaurant-.git
+- **Live Website:** https://shaahinsideeq.netlify.app/
 
 ## Run Locally
 1. Clone the repository
